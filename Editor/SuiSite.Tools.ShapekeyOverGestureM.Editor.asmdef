@@ -1,0 +1,19 @@
+{
+    "name": "SuiSite.Tools.ShapekeyOverGestureM.Editor",
+    "rootNamespace": "ShapekeyOverGestureM",
+    "references": [
+        "SuiSite.Tools.ShapekeyOverGestureM",
+        "vrchat.blackstartx.gesture-manager"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

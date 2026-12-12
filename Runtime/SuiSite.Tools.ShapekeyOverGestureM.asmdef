@@ -1,0 +1,14 @@
+{
+    "name": "SuiSite.Tools.ShapekeyOverGestureM",
+    "rootNamespace": "ShapekeyOverGestureM",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,15 @@
+{
+  "name": "com.suisite.shapekey-over-gesture-m",
+  "displayName": "ShapekeyOverGestureM",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "GestureManager使用時、SkinnedMeshRendererコンポーネント上でのBlendShapesの変更が有効になります。Unity撮影に便利かも。",
+  "author": {
+    "name": "hatomesui",
+    "url": "https://github.com/hatomesui"
+  },
+  "url": "https://github.com/hatomesui/ShapekeyOverGestureM",
+  "vpmDependencies": {
+    "vrchat.blackstartx.gesture-manager": ">=3.9.0"
+  }
+}
