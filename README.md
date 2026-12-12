@@ -1,0 +1,4 @@
+# ShapekeyOverGestureM
+
+GestureManager使用時、SkinnedMeshRendererコンポーネント上でのBlendShapesの変更が有効になります。
+Unity撮影に便利かも。
